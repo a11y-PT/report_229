@@ -1,5 +1,5 @@
 ---
-Componente: "Cookie Banner"          # Entre as aspas escreve o nome do website
+Componente: "Cookie Banner - ARTE"          # Entre as aspas escreve o nome do website
 date: "05/11/2026"                    # Entre as aspas escreve a data de criação do 1º relatório. Os restantes estão no histórico
 uri: "https://preprod.dados.gov.pt/"   # Entre as aspas escreve o domínio do website
 status: "Auditoria a decorrer" # Entre as aspas escreve uma das seguintes opções: "Auditoria a decorrer", "A aguardar correções da entidade", "Concluído" 
