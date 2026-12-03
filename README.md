@@ -1,7 +1,12 @@
 ---
-Componente: "Cookie Banner - ARTE"          # Entre as aspas escreve o nome do website
+website: "Cookie Banner - gov.pt"          # Entre as aspas escreve o nome do website
 date: "05/11/2026"                    # Entre as aspas escreve a data de criação do 1º relatório. Os restantes estão no histórico
-uri: "https://preprod.dados.gov.pt/"   # Entre as aspas escreve o domínio do website
+uri: "[https://www.fmnf.pt/pt](https://preprod.dados.gov.pt/)"   # Entre as aspas escreve o domínio do website
+a11y_statement: "" # Entre as aspas escreve o URL da Declaração de Acessibilidade do website
+a11y_statement_date: "" # Data da declaração de acessibilidade
+owner: "ARTE - Agência para a Reforma Tecnológica do Estado"         # Entre as aspas escrever o nome do owner do website
+seal: ""                          # Entre as aspas escreve Bronze, Prata ou Ouro
+validity: "" # Entre as aspas escreve data de início e data de fim no formato 31/12/1999 a 31/12/2000
 status: "Auditoria a decorrer" # Entre as aspas escreve uma das seguintes opções: "Auditoria a decorrer", "A aguardar correções da entidade", "Concluído" 
 ---
 
